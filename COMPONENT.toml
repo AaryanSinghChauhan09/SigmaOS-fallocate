@@ -1,0 +1,17 @@
+[component]
+name = "fallocate"
+tier = 1
+stability = "beta"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "Preallocate or deallocate file space: fallocate(2)/posix_fallocate modes, punch/zero/insert/collapse ranges, dig-holes SEEK_DATA scan, ul_parse_size suffixes, -v human output (util-linux fallocate port)"
+upstream = ["util-linux"]
+
+[contract]
+provides = ["fallocate", "sigmaos-fallocate", "file-prealloc"]
+depends_on = []
+
+[maturity]
+status = "Beta"
+test_evidence = "29 tests green; differential vs util-linux 2.41.3 fallocate byte-identical stdout/stderr/rc across 90+ invocations incl. file-state comparison"
+next_milestone = "none — flag-complete port"
