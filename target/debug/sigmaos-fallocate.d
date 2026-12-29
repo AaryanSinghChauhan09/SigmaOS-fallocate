@@ -1,1 +1,0 @@
-/home/aaryansinghchauhan/sigmaos-work/SigmaOS-fallocate/target/debug/sigmaos-fallocate: /home/aaryansinghchauhan/sigmaos-work/SigmaOS-fallocate/src/lib.rs /home/aaryansinghchauhan/sigmaos-work/SigmaOS-fallocate/src/main.rs
