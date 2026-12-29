@@ -1,4 +1,4 @@
-# AGENTS.md — fallocate
+# AGENTS.md — SigmaOS-fallocate
 
 ## Build & Test
 

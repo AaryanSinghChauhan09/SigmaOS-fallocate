@@ -1,4 +1,4 @@
-# SigmaOS-fallocate
+# SigmaOS-SigmaOS-fallocate
 
 `fallocate` preallocates or deallocates space in files — a faithful
 port of util-linux `fallocate(1)` (2.41 semantics).

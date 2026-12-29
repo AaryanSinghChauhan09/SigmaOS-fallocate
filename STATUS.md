@@ -1,4 +1,4 @@
-# STATUS — SigmaOS-fallocate
+# STATUS — SigmaOS-SigmaOS-fallocate
 
 ## Maturity
 
