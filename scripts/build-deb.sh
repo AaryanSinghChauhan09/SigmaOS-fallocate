@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: SigmaOS component: fallocate — preallocate or deallocate file space (util-linux port)
- SigmaOS component: fallocate — preallocate or deallocate file space (util-linux port)
+ SigmaOS component: SigmaOS component: fallocate — preallocate or deallocate file space (util-linux port)
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
