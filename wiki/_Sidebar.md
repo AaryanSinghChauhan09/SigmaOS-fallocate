@@ -1,6 +1,7 @@
 ## SigmaOS-fallocate
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-fallocate — Development Plan
 - [fallocate_Wiki](fallocate_Wiki.md) — SigmaOS-fallocate Component Wiki
 
 ## Fleet
